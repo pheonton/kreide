@@ -17,7 +17,7 @@ const draw = (symbol) => {
 export default {
   type: 'worksymbols',
   title: 'Work mode',
-  icon: 'silence',
+  icon: 'workmode',
   defaultSize: { w: 0.22, h: 0.5 },
 
   create(body, ctx) {
