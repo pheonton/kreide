@@ -1262,6 +1262,7 @@ body.pip {
 .work-symbol svg {
   width: 68%;
   height: 68%;
+  overflow: visible; /* wide drawings may reach past their square, still inside the circle */
 }
 .work-label {
   margin: 0;
