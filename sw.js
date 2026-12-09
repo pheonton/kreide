@@ -1,6 +1,6 @@
 // Offline cache for the app files. Student data is never cached here — it lives in localStorage.
 // Bump VERSION when files are added or removed.
-const VERSION = 'kreide-v48';
+const VERSION = 'kreide-v49';
 const ASSETS = [
   './',
   './index.html',
@@ -20,6 +20,7 @@ const ASSETS = [
   './js/widgets/traffic.js',
   './js/widgets/clock.js',
   './js/widgets/noise.js',
+  './js/widgets/worksymbols.js',
   './backgrounds/waves.svg',
   './backgrounds/aurora.svg',
   './backgrounds/lowpoly.svg',

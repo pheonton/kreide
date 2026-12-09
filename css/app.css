@@ -1224,6 +1224,89 @@ body.pip {
   }
 }
 
+/* ---------- Work mode (work symbols) ---------- */
+
+.work {
+  --c: var(--danger);
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto auto;
+  justify-items: center;
+  gap: 3cqh;
+  height: 100%;
+  padding: 0 14px 14px;
+}
+.work[data-symbol='whisper'] {
+  --c: var(--warn);
+}
+.work[data-symbol='group'] {
+  --c: var(--ok);
+}
+.work[data-symbol='hand'] {
+  --c: var(--accent);
+}
+.work-symbol {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  height: 100%;
+  max-width: 100%;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: var(--c);
+  background: color-mix(in srgb, var(--c) 14%, transparent);
+  cursor: pointer;
+  transition: color 0.2s, background 0.2s;
+}
+.work-symbol svg {
+  width: 68%;
+  height: 68%;
+}
+.work-label {
+  margin: 0;
+  font-size: clamp(14px, 8.5cqmin, 72px);
+  font-weight: 700;
+  line-height: 1.15;
+  text-align: center;
+  text-wrap: balance;
+}
+.work-choices {
+  display: flex;
+  gap: 6px;
+}
+.work-choice {
+  display: grid;
+  place-items: center;
+  width: clamp(36px, 9cqmin, 56px);
+  height: clamp(36px, 9cqmin, 56px);
+  padding: 5px;
+  border: 0;
+  border-radius: 10px;
+  color: var(--muted);
+  background: var(--surface-2);
+  cursor: pointer;
+}
+.work-choice svg {
+  width: 100%;
+  height: 100%;
+}
+.work-choice.active {
+  color: var(--accent-text);
+  background: var(--accent);
+}
+/* Small widget: drop the chooser (tap the symbol to switch), then the label. */
+@container (max-height: 170px) {
+  .work-choices {
+    display: none;
+  }
+}
+@container (max-height: 110px) {
+  .work-label {
+    display: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .group-grid.animate .group-card,
   .picker-name.reveal,

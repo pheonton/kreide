@@ -14,5 +14,6 @@ import groups from './groups.js';
 import traffic from './traffic.js';
 import clock from './clock.js';
 import noise from './noise.js';
+import worksymbols from './worksymbols.js';
 
-export const widgetTypes = Object.fromEntries([timer, clock, picker, groups, traffic, noise].map((w) => [w.type, w]));
+export const widgetTypes = Object.fromEntries([timer, clock, picker, groups, traffic, worksymbols, noise].map((w) => [w.type, w]));
